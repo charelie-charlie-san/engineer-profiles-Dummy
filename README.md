@@ -1,36 +1,71 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# エンジニアプロフィールアプリ
 
-## Getting Started
+エンジニアのプロフィールを閲覧・比較できるNext.jsアプリケーションです。
 
-First, run the development server:
+## 機能
+
+### 1. カテゴリーフィルター
+- 画面の上部にカテゴリーボタン（Backend、Frontend、Designer、PMなど）を表示
+- クリックすると一覧がアニメーション付きで並び替わります
+
+### 2. 詳細モーダル
+- エンジニアカードをクリックすると、画面中央に詳細モーダルが表示されます
+- レーダーチャートがアニメーション付きで表示されます
+- プロフィール情報、スキル、プロジェクト実績を確認できます
+
+### 3. 比較機能
+- 「比較モード」ボタンで比較モードを有効化
+- 2人のエンジニアを選択して、レーダーチャートを重ねて表示
+- 得意分野の違いが一目でわかります
+
+## 技術スタック
+
+- **Next.js 16** - Reactフレームワーク
+- **TypeScript** - 型安全性
+- **Tailwind CSS** - スタイリング
+- **Framer Motion** - アニメーション
+- **Recharts** - レーダーチャート
+
+## セットアップ
 
 ```bash
+# 依存関係のインストール
+npm install
+
+# 開発サーバーの起動
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+ブラウザで [http://localhost:3000](http://localhost:3000) を開いてください。
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## プロジェクト構造
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```
+engineer-profiles/
+├── app/
+│   ├── layout.tsx      # ルートレイアウト
+│   ├── page.tsx        # メインページ
+│   └── globals.css     # グローバルスタイル
+├── components/
+│   ├── CategoryFilter.tsx   # カテゴリーフィルター
+│   ├── EngineerCard.tsx     # エンジニアカード
+│   ├── DetailModal.tsx      # 詳細モーダル
+│   └── RadarChart.tsx       # レーダーチャート
+├── data/
+│   └── engineers.json       # エンジニアデータ
+└── types/
+    └── index.ts             # 型定義
+```
 
-## Learn More
+## 使い方
 
-To learn more about Next.js, take a look at the following resources:
+1. **カテゴリーフィルター**: 上部のカテゴリーボタンをクリックして、特定のカテゴリのエンジニアのみを表示
+2. **詳細表示**: エンジニアカードをクリックして詳細情報を表示
+3. **比較モード**: 
+   - 「比較モード ON」ボタンをクリック
+   - 2人のエンジニアを選択（カードのチェックボックスをクリック）
+   - 「比較を表示」ボタンをクリックして比較結果を表示
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## ライセンス
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+MIT

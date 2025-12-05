@@ -1,0 +1,233 @@
+[
+  {
+    "id": "eng_001",
+    "category": "Backend",
+    "name": "佐藤 健一",
+    "role": "SRE / Backend Lead",
+    "experience_years": 8,
+    "status": "Available",
+    "profile_image": "https://placehold.co/400x400/2c3e50/fff?text=Kenichi+S.",
+    "summary": "【堅牢性の鬼】大規模トラフィック処理に強み。Go/Rustによるバックエンド刷新と、AWSコスト削減の実績多数。",
+    "hard_skills": [
+      { "name": "Go / Rust", "score": 95 },
+      { "name": "AWS / Infra", "score": 98 },
+      { "name": "React", "score": 40 },
+      { "name": "Design", "score": 20 },
+      { "name": "Team Lead", "score": 80 }
+    ],
+    "projects": [
+      { "title": "ヘルスケアアプリ刷新", "tech_stack": ["Go", "AWS ECS"] },
+      { "title": "負荷分散システム構築", "tech_stack": ["Terraform", "Rust"] }
+    ],
+    "hourly_rate": 12000,
+    "monthly_rate": 1800000
+  },
+  {
+    "id": "des_001",
+    "category": "Designer",
+    "name": "高橋 美咲",
+    "role": "UI/UX Designer & Frontend",
+    "experience_years": 5,
+    "status": "Available",
+    "profile_image": "https://placehold.co/400x400/e91e63/fff?text=Misaki+T.",
+    "summary": "【実装するデザイナー】Figmaの世界観を1pxのズレもなくReactで再現。マイクロインタラクションの実装が得意。",
+    "hard_skills": [
+      { "name": "UI/UX Design", "score": 100 },
+      { "name": "Figma", "score": 100 },
+      { "name": "React / Next.js", "score": 75 },
+      { "name": "Backend", "score": 30 },
+      { "name": "Motion", "score": 90 }
+    ],
+    "projects": [
+      { "title": "ECサイトデザインシステム", "tech_stack": ["Figma", "Storybook"] },
+      { "title": "アプリUIリニューアル", "tech_stack": ["Framer Motion", "Next.js"] }
+    ],
+    "hourly_rate": 10000,
+    "monthly_rate": 1500000
+  },
+  {
+    "id": "pm_001",
+    "category": "PM",
+    "name": "鈴木 大介",
+    "role": "Project Manager / Scrum Master",
+    "experience_years": 12,
+    "status": "Negotiating",
+    "profile_image": "https://placehold.co/400x400/f39c12/fff?text=Daisuke+S.",
+    "summary": "【炎上案件の火消し役】技術もわかるPMとして、遅延プロジェクトを3ヶ月で正常化。アジャイル導入のコーチングも可能。",
+    "hard_skills": [
+      { "name": "Project Mgmt", "score": 95 },
+      { "name": "Communication", "score": 100 },
+      { "name": "Coding", "score": 40 },
+      { "name": "Documentation", "score": 90 },
+      { "name": "English", "score": 85 }
+    ],
+    "projects": [
+      { "title": "金融システム大規模更改", "tech_stack": ["Jira", "Waterfall"] },
+      { "title": "SaaSアジャイル導入支援", "tech_stack": ["Scrum", "Notion"] }
+    ],
+    "hourly_rate": 15000,
+    "monthly_rate": 2200000
+  },
+  {
+    "id": "eng_002",
+    "category": "Data",
+    "name": "田中 愛子",
+    "role": "Data Scientist / AI Engineer",
+    "experience_years": 4,
+    "status": "Available",
+    "profile_image": "https://placehold.co/400x400/9b59b6/fff?text=Aiko+T.",
+    "summary": "【データ活用特化】Pythonによるデータ分析基盤の構築から、LLMを用いた社内チャットボット開発まで。",
+    "hard_skills": [
+      { "name": "Python", "score": 98 },
+      { "name": "Machine Learning", "score": 90 },
+      { "name": "SQL", "score": 85 },
+      { "name": "Web Dev", "score": 50 },
+      { "name": "Statistics", "score": 95 }
+    ],
+    "projects": [
+      { "title": "売上予測モデル構築", "tech_stack": ["Python", "Scikit-learn"] },
+      { "title": "RAGチャットボット開発", "tech_stack": ["OpenAI API", "LangChain"] }
+    ],
+    "hourly_rate": 11000,
+    "monthly_rate": 1650000
+  },
+  {
+    "id": "eng_003",
+    "category": "Backend",
+    "name": "伊藤 誠",
+    "role": "Java Engineer (Legacy Migration)",
+    "experience_years": 15,
+    "status": "Available",
+    "profile_image": "https://placehold.co/400x400/7f8c8d/fff?text=Makoto+I.",
+    "summary": "【業務システムのベテラン】銀行・公共系の基幹システム経験豊富。オンプレからクラウドへの移行設計に強み。",
+    "hard_skills": [
+      { "name": "Java / Spring", "score": 95 },
+      { "name": "Oracle / SQL", "score": 90 },
+      { "name": "Stability", "score": 100 },
+      { "name": "Modern Web", "score": 40 },
+      { "name": "Team Mgmt", "score": 70 }
+    ],
+    "projects": [
+      { "title": "基幹システムクラウド移行", "tech_stack": ["Java", "AWS"] },
+      { "title": "在庫管理システム保守", "tech_stack": ["Spring Boot", "Oracle"] }
+    ],
+    "hourly_rate": 13000,
+    "monthly_rate": 1950000
+  },
+  {
+    "id": "eng_004",
+    "category": "Frontend",
+    "name": "渡辺 翔太",
+    "role": "Frontend Specialist",
+    "experience_years": 3,
+    "status": "Interviewing",
+    "profile_image": "https://placehold.co/400x400/1abc9c/fff?text=Shota+W.",
+    "summary": "【爆速開発】Vue.js / Nuxt.jsを用いた管理画面開発が得意。最新技術へのキャッチアップが早く、若手ながらリード経験あり。",
+    "hard_skills": [
+      { "name": "Vue / Nuxt", "score": 90 },
+      { "name": "JavaScript", "score": 85 },
+      { "name": "UI Implement", "score": 80 },
+      { "name": "Backend", "score": 30 },
+      { "name": "Speed", "score": 95 }
+    ],
+    "projects": [
+      { "title": "営業支援SaaS開発", "tech_stack": ["Vue.js", "Firebase"] },
+      { "title": "LP量産体制構築", "tech_stack": ["Nuxt.js", "Tailwind"] }
+    ],
+    "hourly_rate": 8000,
+    "monthly_rate": 1200000
+  },
+  {
+    "id": "eng_005",
+    "category": "Mobile",
+    "name": "小林 玲奈",
+    "role": "Mobile App Engineer",
+    "experience_years": 6,
+    "status": "Available",
+    "profile_image": "https://placehold.co/400x400/e67e22/fff?text=Rena+K.",
+    "summary": "【アプリ開発のプロ】Flutterを用いたクロスプラットフォーム開発で、iOS/Android同時リリースを実現します。",
+    "hard_skills": [
+      { "name": "Flutter / Dart", "score": 95 },
+      { "name": "Swift", "score": 80 },
+      { "name": "Kotlin", "score": 75 },
+      { "name": "Firebase", "score": 85 },
+      { "name": "UI Design", "score": 60 }
+    ],
+    "projects": [
+      { "title": "マッチングアプリ開発", "tech_stack": ["Flutter", "Firebase"] },
+      { "title": "店舗用POSアプリ", "tech_stack": ["Swift", "iPadOS"] }
+    ],
+    "hourly_rate": 9500,
+    "monthly_rate": 1425000
+  },
+  {
+    "id": "eng_006",
+    "category": "Backend",
+    "name": "加藤 剛",
+    "role": "PHP / Laravel Engineer",
+    "experience_years": 7,
+    "status": "Available",
+    "profile_image": "https://placehold.co/400x400/34495e/fff?text=Tsuyoshi+K.",
+    "summary": "【コスパ重視の開発】Laravelを用いたECサイト構築経験豊富。WordPressのカスタマイズも深く対応可能。",
+    "hard_skills": [
+      { "name": "PHP / Laravel", "score": 90 },
+      { "name": "WordPress", "score": 95 },
+      { "name": "MySQL", "score": 85 },
+      { "name": "Server Side", "score": 80 },
+      { "name": "Frontend", "score": 50 }
+    ],
+    "projects": [
+      { "title": "中規模ECサイト構築", "tech_stack": ["Laravel", "MySQL"] },
+      { "title": "コーポレートサイト刷新", "tech_stack": ["WordPress", "PHP"] }
+    ],
+    "hourly_rate": 9000,
+    "monthly_rate": 1350000
+  },
+  {
+    "id": "eng_007",
+    "category": "Fullstack",
+    "name": "中村 裕子",
+    "role": "Full-stack (Ruby on Rails)",
+    "experience_years": 5,
+    "status": "Available",
+    "profile_image": "https://placehold.co/400x400/c0392b/fff?text=Yuko+N.",
+    "summary": "【バランス型】Ruby on Railsでのバックエンド開発から、Reactでのフロント実装まで一人でこなすスタートアップ向け人材。",
+    "hard_skills": [
+      { "name": "Ruby on Rails", "score": 90 },
+      { "name": "React", "score": 70 },
+      { "name": "PostgreSQL", "score": 80 },
+      { "name": "AWS Basic", "score": 65 },
+      { "name": "Agile", "score": 85 }
+    ],
+    "projects": [
+      { "title": "HRTechサービス立ち上げ", "tech_stack": ["Rails", "React"] },
+      { "title": "予約管理システム", "tech_stack": ["Ruby", "Heroku"] }
+    ],
+    "hourly_rate": 10000,
+    "monthly_rate": 1500000
+  },
+  {
+    "id": "eng_008",
+    "category": "Junior",
+    "name": "山本 拓也",
+    "role": "Junior Engineer (High Potential)",
+    "experience_years": 1,
+    "status": "Available",
+    "profile_image": "https://placehold.co/400x400/27ae60/fff?text=Takuya+Y.",
+    "summary": "【ポテンシャル採用】実務経験は浅いが、個人開発で3つのアプリをリリース。吸収力が非常に高く、生成AI活用も得意。",
+    "hard_skills": [
+      { "name": "Passion / Motivation", "score": 100 },
+      { "name": "JavaScript", "score": 60 },
+      { "name": "Generative AI", "score": 90 },
+      { "name": "Team Work", "score": 85 },
+      { "name": "Experience", "score": 30 }
+    ],
+    "projects": [
+      { "title": "個人開発アプリ公開", "tech_stack": ["Next.js", "Vercel"] },
+      { "title": "ハッカソン優勝", "tech_stack": ["Python", "GPT-4"] }
+    ],
+    "hourly_rate": 6000,
+    "monthly_rate": 900000
+  }
+]
+
